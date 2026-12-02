@@ -1,0 +1,256 @@
+/*estilo general*/
+
+body {
+    background-color: #e9d8ba;
+    color: #302017;
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+.title, .subtitle {
+    font-family: Georgia, serif;
+    color: #432b1d;
+}
+
+h2.title {
+    font-size: 44px;
+}
+
+h3.subtitle {
+    font-size: 28px;
+}
+
+/*inicio y menu*/
+
+#inicio h1 {
+    font-size: 80px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+#inicio p {
+    margin-bottom: 16px;
+}
+
+#inicio img {
+    display: block;
+    width: 100%;
+}
+
+#inicio .navbar {
+    background-color: #302017;
+    margin-bottom: 30px;
+}
+
+#inicio .navbar-item {
+    color: #f5ead5;
+}
+
+#inicio .navbar-item:hover {
+    background-color: #543824;
+    color: #f5ead5;
+}
+
+/*tarjetas y recuadros*/
+
+.card, .box {
+    background-color: #f5ead5;
+    color: #302017;
+    border: 1px solid #b89a6e;
+}
+
+#equipo .container > p {
+    margin-bottom: 24px;
+}
+
+#equipo .card-image {
+    max-width: 250px;
+    margin: 0 auto;
+}
+
+#jugar .card-content p {
+    margin-bottom: 16px;
+}
+
+/*botones*/
+
+#inicio .button,
+#jugar .button {
+    background-color: #c8aa72;
+    color: #302017;
+    border: 1px solid #8c6a40;
+}
+
+#inicio .button:hover,
+#jugar .button:hover {
+    background-color: #b8955c;
+    color: #302017;
+}
+
+/*proceso*/
+
+#proceso a {
+    color: #654326;
+    text-decoration: underline;
+}
+
+#proceso figcaption {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/*adaptacion a pantallas chicas*/
+
+@media (max-width: 700px) {
+    #inicio h1 {
+        font-size: 48px;
+    }
+
+    h2.title {
+        font-size: 34px;
+    }
+}
+
+#inicio {
+    padding-bottom: 25px;
+}
+
+#equipo {
+    padding-top: 25px;
+}
+
+/*portada*/
+
+#inicio {
+    background-color: #24170f;
+    color: #f3e5cb;
+    padding-bottom: 45px;
+}
+
+#inicio h1,
+#inicio .subtitle,
+#inicio strong {
+    color: #f3e5cb;
+}
+
+/*menu*/
+
+/*franja superior*/
+
+#menu-principal {
+    background-color: #c8aa72;
+    background-image: linear-gradient(#d8b985, #b9925d);
+    border-bottom: 3px solid #79532f;
+    justify-content: center;
+    padding: 0 12px;
+}
+
+#menu-principal .navbar-item {
+    color: #302017;
+    font-weight: bold;
+    padding: 10px 16px;
+}
+
+#menu-principal .navbar-item:hover {
+    background-color: #e2c392;
+    color: #302017;
+    text-decoration: underline;
+}
+
+/*quienes somos*/
+
+#equipo {
+    background-color: #f3e5cb;
+    padding-top: 40px;
+}
+
+#equipo .container > p {
+    max-width: 780px;
+}
+
+/*jugar*/
+
+#jugar {
+    background-color: #302017;
+}
+
+#jugar h2.title {
+    color: #f3e5cb;
+}
+
+/*proceso*/
+
+#proceso .proyecto-proceso {
+    border-top: 1px solid #b89a6e;
+    padding-top: 24px;
+    margin-bottom: 36px;
+}
+
+#proceso figure img {
+    display: block;
+    width: 100%;
+}
+
+#proceso details {
+    background-color: #f5ead5;
+    border: 1px solid #b89a6e;
+    padding: 12px 18px;
+}
+
+#proceso summary {
+    color: #432b1d;
+    font-weight: bold;
+}
+
+#proceso details figure {
+    margin-top: 16px;
+}
+
+/*titulos de proceso*/
+
+#proceso .proyecto-proceso h3 {
+    color: #432b1d;
+    font-size: 34px;
+    font-weight: bold;
+    border-left: 3px solid #b89a6e;
+    padding-left: 12px;
+    margin-bottom: 16px;
+}
+
+/*menu en celular*/
+
+@media (max-width: 700px) {
+    #menu-principal {
+        padding: 0 4px;
+    }
+
+    #menu-principal .navbar-item {
+        font-size: 13px;
+        padding: 10px 6px;
+        white-space: nowrap;
+    }
+}
+
+/*quienes somos*/
+
+#equipo h2.title {
+    text-align: left;
+}
+
+#equipo .container > p {
+    max-width: none;
+    margin: 0 0 26px;
+    text-align: left;
+}
+
+#equipo .card {
+    border: 2px solid #b89a6e;
+}
+
+/*marco de las imagenes de proceso*/
+
+#proceso .column figure {
+    background-color: #f5ead5;
+    border: 1px solid #b89a6e;
+    padding: 8px;
+}
